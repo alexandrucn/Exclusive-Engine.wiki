@@ -1,4 +1,3 @@
-go to source and open StoryMenuState.hx go to 29 and to ['Senpai', 'Roses', 'Thorns'] introduct , and press enter and add ['YourSong', 'YourSong2', 'YourSong3'] now go to 33 and now to the last true one intruduct , and intrduct now true now go to 42 and introduct , now intruduct your week Character now go to 52 and intruduct , now press enter and intruduct "Your Week Name" Now go to art and go to flashFiles and open campaign_menu_UI_assets.fla and and leave it open and go to assets and go to images and open campaign_menu_UI_assets.xml and make new week image and click convet to symbol and name it week 7
-now click edit symbols and make new image with your image and make it your week color now save it and open campaign_menu_UI_assets.xml 
-and select what's in campaign_menu_UI_assets.xml and select your week image and build your game using cmd and type lime test windows
-now your week is done.
+go to source and open StoryMenuState.hx go to 29 and to ['Senpai', 'Roses', 'Thorns'] introduct , and press enter and add ['YourSong', 'YourSong2', 'YourSong3'] now go to 33 and now to the last true one intruduct , and intrduct now true now go to 42 and introduct , now intruduct your week Character now go to 52 and intruduct , now press enter and intruduct "Your Week Name" Now make an image for your week and and name it week 7
+now go to assets then on images then to story menu and then paste the image file on storymenu
+now you can build the game using cmd and the source code location and write lime test windows
